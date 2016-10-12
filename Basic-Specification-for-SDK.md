@@ -16,8 +16,7 @@ Further, as this library will ultimately be provided as an official Microsoft SD
 * Windows 7 and later
 
 ### Ruby Framework Version Support
-* 1.8.7 
-* 1.9.3
+* 2.0.0 +
 
 ### Style Considerations
 * Code should follow the [Github Style Guide for Ruby](https://github.com/styleguide/ruby)
