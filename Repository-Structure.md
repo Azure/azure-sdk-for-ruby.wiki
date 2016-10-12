@@ -1,0 +1,44 @@
+```
+Azure-sdk-for-ruby
+      |--- runtime
+            |--- ms-rest
+                |--- lib
+                |--- …
+                |--- ms_rest.gemspec
+            |--- ms-rest-azure
+                |--- lib
+                |--- ...
+                |--- ms_rest_azure.gemspec
+      |--- management
+            |--- azure_mgmt_authorization
+                |--- lib
+                |--- ...
+                |--- azure_mgmt_authorization.gemspec
+            |--- ...
+            |--- ...
+            |--- azure_mgmt_web
+                |--- lib
+                |--- ...
+                |--- azure_mgmt_web.gemspec
+      |--- data
+            |--- azure_batch
+                |--- lib
+                |--- ...
+                |--- azure_batch.gemspec
+            |--- ...
+            |--- ...
+            |--- azure_keyvault
+                |--- lib
+                |--- ...
+                |--- azure_keyvault.gemspec
+      |--- azure_sdk
+            |--- lib
+            |--- ...
+            |--- azure_sdk.gemspec
+      |--- Rakefile.rb
+      |--- Gemfile
+      |--- vcr_helper.rb
+      |--- README.md
+      |--- swagger_to_sdk_config.json
+      |--- .travis.yml
+```
