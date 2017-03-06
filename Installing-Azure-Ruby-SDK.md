@@ -16,4 +16,6 @@ gem 'azure_mgmt_resources'
 gem 'azure_mgmt_network'
 ```
 
-Alternatively, you could use `gem install azure_sdk` or `gem 'azure'`(in your gemfile) to install all the associated azure gems. 
+Alternatively, you could use `gem install azure_sdk` or `gem 'azure'`(in the gemfile) to install all the associated azure gems. 
+
+Be aware the Azure Resource Manager Ruby SDK is in preview and will likely have breaking interface changes in upcoming releases. An increased number in Minor version may indicate breaking changes.
