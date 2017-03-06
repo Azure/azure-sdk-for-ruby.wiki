@@ -1,1 +1,1 @@
-Prerequisites
+The only prerequisite for using Azure SDK for Ruby is Ruby. Azure SDK for Ruby supports all Ruby 2+ versions. The instruction on installing Ruby is available [here](https://www.ruby-lang.org/en/documentation/installation/)
