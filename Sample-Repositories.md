@@ -1,0 +1,1 @@
+A set of getting-started sample repositories have been created and available at [Azure Samples](https://github.com/Azure-Samples?utf8=%E2%9C%93&q=&type=&language=ruby)
