@@ -1,5 +1,5 @@
 This page will help users in setting up the environment and using the Azure SDK for Ruby.
 
-1. Prerequisites
+1. [Prerequisites](https://github.com/Azure/azure-sdk-for-ruby/wiki/Prerequisites)
 2. Installing Ruby SDK
 3. Using Ruby SDK
