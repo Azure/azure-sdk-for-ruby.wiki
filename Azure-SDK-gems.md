@@ -33,13 +33,9 @@ Azure SDK for Ruby has the following gems:
 * [Subscriptions](https://rubygems.org/gems/azure_mgmt_subscriptions) Manage Azure subscriptions
 * [Traffic Manager](https://rubygems.org/gems/azure_mgmt_traffic_manager) Azure Traffic Manager's profile & endpoint management
 * [WebApps](https://rubygems.org/gems/azure_mgmt_web) Manage WebApps, formally known as WebSites
-
-## Azure Services
 * [Storage](https://github.com/Azure/azure-sdk-for-ruby/tree/asm#storage)
- Azure Storage is now availabe in its own preview gem and GitHub [repo](https://github.com/Azure/azure-storage-ruby)
-* [Service Bus](https://github.com/Azure/azure-sdk-for-ruby/tree/asm#usage)
-    * [Relays](https://github.com/Azure/azure-sdk-for-ruby/tree/asm#relays)
-    * [Topics](https://github.com/Azure/azure-sdk-for-ruby/tree/asm#topics)
-    * Queues
+  Azure Storage is now availabe in its own preview gem and GitHub [repo](https://github.com/Azure/azure-storage-ruby)
 
-All the above gems (except Service Bus) are grouped as one gem - [Azure SDK](https://rubygems.org/gems/azure_sdk)
+All the above gems are grouped as one gem - [Azure SDK](https://rubygems.org/gems/azure_sdk). 
+
+In addition to these gems, there is an [azure](https://rubygems.org/gems/azure) gem which has support for Service Bus, queues, etc. This gem in still a supported gem. But, there is no active development for new features for this gem.
