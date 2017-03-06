@@ -41,3 +41,5 @@ Azure SDK for Ruby has the following gems:
     * [Relays](https://github.com/Azure/azure-sdk-for-ruby/tree/asm#relays)
     * [Topics](https://github.com/Azure/azure-sdk-for-ruby/tree/asm#topics)
     * Queues
+
+All the above gems (except Service Bus) are grouped as one gem - [Azure SDK](https://rubygems.org/gems/azure_sdk)
