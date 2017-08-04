@@ -1,4 +1,4 @@
-This page describes the steps to generate the custom Ruby SDKs for Azure Stack.
+This page describes the steps to generate the custom Ruby SDKs for Azure Stack. This page takes compute service as an example for generation. Similar steps need to be followed for every service for which SDK should be generated.
 
 ## Phase I: Setting up Specs Repository
 ### Step 1: Clone the Specs repository
