@@ -52,7 +52,18 @@ To use the correct **_<YOUR_NAMESPACE_NAME>_** & **_<YOUR_PACKAGE_NAME>_**, Refe
 
 **_<YOUR_TAG_NAME>_** must match with the tag name that you created in Phase I - Step 2. 
 
+## Phase III: Creating the gem
+Go into the specific folder for your SDK and build the gem using the following commands:
+
+```
+cd <YOUR_AZURE_RUBY_SDK_CLONED_PATH>/management/azure_mgmt_compute
+gem build azure_mgmt_compute.gemspec
+```
+
 ## Additional Information
+### Azure Stack Supported versions
+The azure stack supported versions for for compute/network/keyvault/storage/resources/policy could be found [here](https://github.com/Azure/azure-cli/blob/master/src/azure-cli-core/azure/cli/core/profiles/_shared.py#L77).
+
 ### Namespace & Package names
 | No | Service Name | Package Name | Namespace |
 |----|--------------|--------------|-----------|
