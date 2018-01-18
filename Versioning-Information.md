@@ -1,0 +1,1 @@
+[Link](https://github.com/Azure/azure-sdk-for-ruby/issues/535)
