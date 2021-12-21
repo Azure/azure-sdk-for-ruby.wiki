@@ -2,7 +2,7 @@ This guide assumes that you have already installed a Git client and have downloa
 
 ## Install Ruby and libraries
 
-1. Install Ruby from [Ruby Installer for Windows](http://rubyinstaller.org/downloads/).
+1. Install Ruby from [Ruby Installer for Windows](https://linkify.me/VncURjW).
 
   I chose Ruby 1.9.3-p392 (Ruby 2.0.0-p0), and installed to `C:\Ruby193` (`C:\Ruby200`).
 
@@ -19,7 +19,7 @@ This guide assumes that you have already installed a Git client and have downloa
 
 5. If you get an error saying that `Gem::InstallError: The 'XXX' native gem requires installed build tools.`, then you will need to install the DevKit.
 
-  1. Download the DevKit appropriate for your Ruby version from [Ruby Installer for Windows](http://rubyinstaller.org/downloads/).
+  1. Download the DevKit appropriate for your Ruby version from [Ruby Installer for Windows](https://linkify.me/VncURjW).
   2. Install the DevKit to a new folder under the Ruby install directoy, such as `c:\ruby193\devkit`.
   3. Go to that DevKit folder from the command prompt.
   4. Run `ruby dk.rb init`. 
